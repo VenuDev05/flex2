@@ -1,0 +1,31 @@
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: greenyellow;
+    padding: 30px;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+.article{
+    height: 420px;
+    width: 60%;
+}
+.aside{
+    height: 420px;
+    width: 20%;
+    background-color:antiquewhite;
+}
+.nav{
+    height: 420px;
+    width: 20%;
+    background-color: rgb(104, 104, 237);
+}
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: greenyellow;
+    padding: 30px;
+}
